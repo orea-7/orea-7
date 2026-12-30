@@ -1,5 +1,5 @@
-<img src="../gorsel/kacis.gif" width="100%" alt="Kaçtın! Kapı açıldı, sabah olmuş bile.">
+<img src="../sahne/kacis.gif" width="100%" alt="Kaçtın! Yaratığı yendin, kapı açıldı.">
 
 <p align="center">
-<a href="../README.md"><img src="../gorsel/b-bastan.png" width="32%" alt="Baştan oyna"></a>
+<a href="../README.md"><img src="../sahne/b-bastan.png" width="32%" alt="Baştan oyna"></a>
 </p>

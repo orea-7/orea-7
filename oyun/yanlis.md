@@ -1,6 +1,6 @@
-<img src="../gorsel/yanlis.gif" width="100%" alt="Yanlış! Anahtar yok sana!">
+<img src="../sahne/yanlis.gif" width="100%" alt="Yenemedin. Bir el daha?">
 
 <p align="center">
-<a href="./yatak.md"><img src="../gorsel/b-tekrar.png" width="32%" alt="Tekrar dene"></a>
-<a href="../README.md"><img src="../gorsel/b-oda.png" width="32%" alt="Odaya dön"></a>
+<a href="./yatak.md"><img src="../sahne/b-tekrar.png" width="32%" alt="Tekrar dene"></a>
+<a href="../README.md"><img src="../sahne/b-oda.png" width="32%" alt="Odaya dön"></a>
 </p>
